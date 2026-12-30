@@ -1,0 +1,8 @@
+# Ignore generated PDF reports and output artifacts
+*.pdf
+output/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
